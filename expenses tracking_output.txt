@@ -1,0 +1,55 @@
+
+---
+
+## `sample_output.txt`
+
+```txt
+--- Expense Tracker ---
+1. Add Expense
+2. View All Expenses
+3. Update Expense
+4. Delete Expense
+5. Total Expenses
+6. Category Summary
+7. Expenses by Date
+8. Exit
+Enter choice (1-8): 1
+
+Enter category: Food
+Enter description: Lunch at canteen
+Enter amount: 120
+ Expense added successfully!
+
+--- Expense Tracker ---
+Enter choice (1-8): 1
+
+Enter category: Travel
+Enter description: Bus fare
+Enter amount: 50
+ Expense added successfully!
+
+--- Expense Tracker ---
+Enter choice (1-8): 2
+
+ID | Date | Category | Amount | Description
+------------------------------------------------------------
+(1, '2026-01-16', 'Food', 120.0, 'Lunch at canteen')
+(2, '2026-01-16', 'Travel', 50.0, 'Bus fare')
+
+--- Expense Tracker ---
+Enter choice (1-8): 5
+
+ Total Expenses: 170.0
+
+--- Expense Tracker ---
+Enter choice (1-8): 6
+
+ Category-wise Expenses
+------------------------------
+Food: 120.0
+Travel: 50.0
+
+--- Expense Tracker ---
+Enter choice (1-8): 8
+
+ Exiting program
